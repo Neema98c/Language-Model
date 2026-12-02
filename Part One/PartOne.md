@@ -64,7 +64,17 @@ Part One covers the tutorial, following closely to ensure that everything runs c
 
 *  With the full list of characters accounted for, they need to be converted into something that the computer can perform calculations on, also known as encoding.
 
+*  Encoding will convert the characters into an integer, and decoding will convert integers back into characters again, so that an output can be read by humans.
+
 *  For this tutorial project, the code provided in the youtube video was used:
 
 ![Annotated decoder/encoder code snippet](image.png)
 
+*  After the characters have been paired into the itos and stoi dictionaries, two lambda functions, decode and encode, are used to now convert between the two formats,
+   for example:
+
+    > print(encode('hello world))
+    [46, 43, 50, 50, 53, 1, 61, 53, 56, 50, 42]
+
+    > print(decode([46, 43, 50, 50, 53, 1, 61, 53, 56, 50, 42]))
+    hello world
