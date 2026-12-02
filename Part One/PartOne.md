@@ -12,7 +12,6 @@ Part One covers the tutorial, following closely to ensure that everything runs c
   > 1,115,394 
 
 <li>and then by displaying the first 1000 characters.</li>
-<br>
  
   > 
     First Citizen:
