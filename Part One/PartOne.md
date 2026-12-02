@@ -10,11 +10,12 @@ Part One covers the tutorial, following closely to ensure that everything runs c
 
 * The input.txt file is saved as an input, and then checked for the number of characters present:
  
-  > 1,115,394 
+    > 1,115,394 
 
 * And then by displaying the first 1000 characters:
  
-  > 
+  
+    > 
     First Citizen:
     Before we proceed any further, hear me speak.
 
