@@ -1,17 +1,18 @@
 # Part One
 
 Part One covers the tutorial, following closely to ensure that everything runs correctly. Subsequent parts will involve experimenting and developing on the ideas formed here.
-<br>
 
-<li>First the tiny shakespeare dataset was downloaded from: https://github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt </li>
 
-<li>Following this, the dataset is read into the python file train.py, where the code for part one will be written. </li>
 
-<li>The input.txt file is saved as an input, and then checked for the number of characters present: </li>
+* First the tiny shakespeare dataset was downloaded from: https://github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt
+
+* Following this, the dataset is read into the python file train.py, where the code for part one will be written.
+
+* The input.txt file is saved as an input, and then checked for the number of characters present:
  
   > 1,115,394 
 
-<li>And then by displaying the first 1000 characters:</li>
+* And then by displaying the first 1000 characters:
  
   > 
     First Citizen:
@@ -54,17 +55,17 @@ Part One covers the tutorial, following closely to ensure that everything runs c
     our pikes, ere we become rakes: for the gods know I
     speak this in hunger for bread, not in thirst for revenge.
 
-<li> This is commented out in the final python program but useful to check that the dataset is present and in a format that can be worked with going forward.
+*  This is commented out in the final python program but useful to check that the dataset is present and in a format that can be worked with going forward.
 
-<li> The characters in this dataset are seperated into a set, and then placed into a list and sorted to show all of the characters used in this dataset:
+*  The characters in this dataset are seperated into a set, and then placed into a list and sorted to show all of the characters used in this dataset:
 
     >  !$&',-.3:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
 
-<li> This also includes space ' ' and the new line character. This shows that there are 65 characters to account for in the language model.
+*  This also includes space ' ' and the new line character. This shows that there are 65 characters to account for in the language model.
 
-<li> With the full list of characters accounted for, they need to be converted into something that the computer can perform calculations on, also known as encoding.
+*  With the full list of characters accounted for, they need to be converted into something that the computer can perform calculations on, also known as encoding.
 
-<li> For this tutorial project, the code provided in the youtube video was used:
+*  For this tutorial project, the code provided in the youtube video was used:
 
-![Annotated Tokeniser code](image.png)
+![Annotated decoder/encoder code snippet](image.png)
 
