@@ -2,14 +2,17 @@
 
 Part One covers the tutorial, following closely to ensure that everything runs correctly. Subsequent parts will involve experimenting and developing on the ideas formed here.
 
+
 <li>First the tiny shakespeare dataset was downloaded from: https://github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt </li>
 
 <li>Following this, the dataset is read into the python file train.py, where the code for part one will be written. </li>
 
 <li>The input.txt file is saved as an input, and then checked for the number of characters present: </li>
+ 
   > 1,115,394 
 
 <li>and then by displaying the first 1000 characters.</li>
+ 
   > First Citizen:
     Before we proceed any further, hear me speak.
 
