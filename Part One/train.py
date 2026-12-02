@@ -7,7 +7,7 @@ with open('Part One/input.txt', 'r', encoding='utf-8') as tinyShakespeare:
 
 
 #print('total characters in the dataset: ', len(text))
-#print(text[:1000])
+print(text[:1000])
 
 characters = sorted(list(set(text)))
 vocab_size = len(characters)
