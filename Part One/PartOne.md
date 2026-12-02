@@ -74,7 +74,9 @@ Part One covers the tutorial, following closely to ensure that everything runs c
    for example:
 
     > print(encode('hello world))
-    [46, 43, 50, 50, 53, 1, 61, 53, 56, 50, 42]
+    >
+    > [46, 43, 50, 50, 53, 1, 61, 53, 56, 50, 42]
 
     > print(decode([46, 43, 50, 50, 53, 1, 61, 53, 56, 50, 42]))
-    hello world
+    >
+    > hello world
