@@ -11,7 +11,7 @@ Part One covers the tutorial, following closely to ensure that everything runs c
  
   > 1,115,394 
 
-<li>and then by displaying the first 1000 characters.</li>
+<li>And then by displaying the first 1000 characters:</li>
  
   > 
     First Citizen:
@@ -53,3 +53,34 @@ Part One covers the tutorial, following closely to ensure that everything runs c
     sufferance is a gain to them Let us revenge this with
     our pikes, ere we become rakes: for the gods know I
     speak this in hunger for bread, not in thirst for revenge.
+
+<li> This is commented out in the final python program but useful to check that the dataset is present and in a format that can be worked with going forward.
+
+<li> The characters in this dataset are seperated into a set, and then placed into a list and sorted to show all of the characters used in this dataset:
+
+    >  !$&',-.3:;?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
+
+<li> This also includes space ' ' and the new line character. This shows that there are 65 characters to account for in the language model.
+
+<li> With the full list of characters accounted for, they need to be converted into something that the computer can perform calculations on, also known as encoding.
+
+<li> For this tutorial project, the code provided in the youtube video was used:
+
+![Annotated Tokeniser code](image.png)
+
+<details>
+<summary>//This code at first appeared quite complicated, but it turns out to be quite simple.
+
+//stoi or String TO Integer, takes the character and current position in the array and links
+//them together in a dictionary.
+
+//itos or Integer TO String, takes the current position of the array and the character and links
+//them together in a dictionary.
+
+stoi = {ch:i for i, ch in enumerate(characters)}
+itos = {i:ch for i, ch in enumerate(characters)}
+
+//so now we are storing {0: 'a', 1: 'b', 2: 'c' ... and also {'a': 0, 'b': 1, 'c': 2 ...
+
+encode = lambda s: [stoi[c] for c in s] #encoder: take a string, output a list of integers
+decode = lambda l: ''.join([itos[i] for i in l]) #decoder: take a list of integers, output a string</summary>
