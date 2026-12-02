@@ -1,7 +1,7 @@
 # Part One
 
 Part One covers the tutorial, following closely to ensure that everything runs correctly. Subsequent parts will involve experimenting and developing on the ideas formed here.
-
+<br>
 
 <li>First the tiny shakespeare dataset was downloaded from: https://github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt </li>
 
@@ -12,8 +12,10 @@ Part One covers the tutorial, following closely to ensure that everything runs c
   > 1,115,394 
 
 <li>and then by displaying the first 1000 characters.</li>
+<br>
  
-  > First Citizen:
+  > 
+    First Citizen:
     Before we proceed any further, hear me speak.
 
     All:
