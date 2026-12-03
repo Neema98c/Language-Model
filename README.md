@@ -1,12 +1,8 @@
 # Language-Model
 Creating a language model for fun and learning, following the tutorial on Youtube by Andrej Karpathy, viewable at: https://www.youtube.com/watch?v=kCc8FmEb1nY
 
-Plan:
+##Plan:
 
-<ul>
-<li> Follow tutorial to make a character based model as prescribed by the tutorial.</li>
-<li> Follow tutorial to make a character based model using my own dataset, potentially a larger one.</li>
-<li> Tokenise a dataset, and make a token based model.</li>
-</ul>
-
-
+* Follow tutorial to make a character based model as demonstrated by the tutorial.
+* Use the same techniques to make a character based model using a different dataset.
+* Experiment with other methods of encoding and tokenising the dataset, to observe how the output changes
